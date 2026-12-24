@@ -215,3 +215,5 @@ footer{background:#041f27;color:var(--sand2);padding:62px 0 30px}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 .navlinks a{white-space:nowrap}
 @media(min-width:901px) and (max-width:1060px){.navlinks{gap:15px}.navlinks a{font-size:.83rem}.nav-cta{padding:10px 15px}}
+
+.sec-head p a,a.eml[data-show]{text-decoration:underline}
